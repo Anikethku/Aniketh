@@ -1,6 +1,8 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
-
+I'm Currently Pursuing B.E in Computer Science at Shri JayaChamarajendra College<br>
+My HomeTown Was Shimoga<br>
+I'm Currently living in Mysore<br>
+I'm Currently learning full stack technology and DSA<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Aniketh K U) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anikethku2005@gmail.com) 
